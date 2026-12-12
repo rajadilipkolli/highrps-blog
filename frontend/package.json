@@ -6,9 +6,10 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "npm run typecheck && ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "typecheck": "npm run typecheck --workspace tools/typescript"
   },
   "dependencies": {
     "@angular/common": "^22.1.0",
@@ -44,5 +45,8 @@
         }
       }
     ]
-  }
+  },
+  "workspaces": [
+    "tools/typescript"
+  ]
 }
