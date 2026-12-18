@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath/>
     <!-- lookup parent from repository -->
   </parent>
@@ -22,7 +22,7 @@
     <datasource-micrometer-spring-boot.version>2.3.1</datasource-micrometer-spring-boot.version>
     <bootui.version>2.7.0</bootui.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <jacoco.minimum.coverage>50%</jacoco.minimum.coverage>
+    <jacoco.minimum.coverage>60%</jacoco.minimum.coverage>
     <palantir-java-format.version>2.102.0</palantir-java-format.version>
     <spotless.version>3.12.0</spotless.version>
     <archunit.version>1.5.1</archunit.version>
