@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath/>
     <!-- lookup parent from repository -->
   </parent>
@@ -16,13 +16,13 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <java.version>25</java.version>
     <spring-modulith.version>2.2.0</spring-modulith.version>
-    <tc-mailpit.version>1.4.0</tc-mailpit.version>
+    <tc-mailpit.version>1.4.1</tc-mailpit.version>
     <jjwt.version>0.13.0</jjwt.version>
     <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
     <datasource-micrometer-spring-boot.version>2.3.1</datasource-micrometer-spring-boot.version>
-    <bootui.version>2.6.0</bootui.version>
+    <bootui.version>2.8.0</bootui.version>
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <jacoco.minimum.coverage>50%</jacoco.minimum.coverage>
+    <jacoco.minimum.coverage>60%</jacoco.minimum.coverage>
     <palantir-java-format.version>2.102.0</palantir-java-format.version>
     <spotless.version>3.12.0</spotless.version>
     <archunit.version>1.5.1</archunit.version>
