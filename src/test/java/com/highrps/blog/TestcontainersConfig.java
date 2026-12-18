@@ -18,7 +18,7 @@ import org.testcontainers.rabbitmq.RabbitMQContainer;
 public class TestcontainersConfig {
 
     @Container
-    MailpitContainer mailpit = new MailpitContainer("axllent/mailpit:v1.31");
+    MailpitContainer mailpit = new MailpitContainer("axllent/mailpit:v1.35");
 
     @Container
     static RabbitMQContainer rabbitmq = new RabbitMQContainer(parse("rabbitmq:4-management"));
@@ -27,12 +27,12 @@ public class TestcontainersConfig {
     static GenericContainer<?> redis = new GenericContainer<>(parse("redis:8-alpine")).withExposedPorts(6379);
 
     @Container
-    static LgtmStackContainer lgtm = new LgtmStackContainer(parse("grafana/otel-lgtm:0.37.0"));
+    static LgtmStackContainer lgtm = new LgtmStackContainer(parse("grafana/otel-lgtm:0.44.0"));
 
     @Bean
     @ServiceConnection
     PostgreSQLContainer postgres() {
-        return new PostgreSQLContainer(parse("postgres:18-alpine"));
+        return new PostgreSQLContainer(parse("postgres:19-alpine"));
     }
 
     @Bean
