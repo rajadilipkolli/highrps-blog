@@ -1,0 +1,10 @@
+{
+  "name": "frontend-typecheck",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ../../tsconfig.app.json"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.0"
+  }
+}
